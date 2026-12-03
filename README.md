@@ -79,7 +79,7 @@ flowchart LR
 - [x] Week 6: UART Intel HEX bootloader, RAM write, CPU reset release
 - [x] Week 7: C toolchain (`riscv-none-elf-gcc` + Make), `blink.c` on hardware
 - [x] Week 8: Memory-mapped UART C library (`printf`, RX FIFO, echo)
-- [ ] Week 9-10: Timer, interrupts, SPI OLED
+- [x] Week 9-10: Timer, interrupts, SPI OLED
 - [ ] Week 11-12: Integration + Dhrystone benchmark
 
 ## Weekly Summaries
@@ -92,3 +92,4 @@ flowchart LR
 - [Week 7](hw/week7/README.md) — C toolchain + `blink.c`
 - [Week 8](hw/week8/README.md) — UART C library
 - [Week 9](hw/week9/README.md) — Timer + Interrupts
+- [Week 10](hw/week9/week10_README.md). — I2C Master + 1602 LCD
