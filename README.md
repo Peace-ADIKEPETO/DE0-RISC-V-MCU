@@ -92,4 +92,4 @@ flowchart LR
 - [Week 7](hw/week7/README.md) — C toolchain + `blink.c`
 - [Week 8](hw/week8/README.md) — UART C library
 - [Week 9](hw/week9/README.md) — Timer + Interrupts
-- [Week 10](hw/week9/week10_README.md). — I2C Master + 1602 LCD
+- [Week 10](hw/week10_README.md). — I2C Master + 1602 LCD
